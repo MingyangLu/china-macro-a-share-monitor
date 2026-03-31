@@ -1,0 +1,4 @@
+interface:
+  display_name: "China Macro A-Share Monitor"
+  short_description: "Track macro news that may move Chinese equities"
+  default_prompt: "Use $china-macro-a-share-monitor to gather the latest macro news that could materially affect the Chinese stock market and produce a fixed-format bullish/bearish/neutral scored report."
